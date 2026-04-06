@@ -1,0 +1,35 @@
+{
+  "name": "discord-private-voice-manager",
+  "version": "1.0.0",
+  "description": "Open-source Discord bot for private voice channel creation and management.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run prisma:generate && tsc",
+    "check": "tsc --noEmit",
+    "dev": "tsx watch build/index.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "discordjs",
+    "prisma",
+    "typescript",
+    "voice-channel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^6.6.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "prisma": "^6.6.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
